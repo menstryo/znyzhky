@@ -1,0 +1,56 @@
+[silpo] дерево категорій: 1176
+[silpo] промо-товарів: 16529 з 16529
+[silpo] готово: 2235 товарів, 2235 фото, 26 с
+[atb] https://www.atbmarket.com/promo/economy: HTTP 403 — перемикаюсь на браузер
+[atb] economy p1: https://www.atbmarket.com/promo/economy: немає «article.catalog-item» (HTTP 403, «Трохи зачекайте…»)
+[atb] economy: +0 (через браузер)
+[atb] sale_tovari p1: https://www.atbmarket.com/promo/sale_tovari: немає «article.catalog-item» (HTTP 403, «Трохи зачекайте…»)
+[atb] sale_tovari: +0 (через браузер)
+[atb] znyzhky p1: https://www.atbmarket.com/promo/znyzhky: немає «article.catalog-item» (HTTP 403, «Трохи зачекайте…»)
+[atb] znyzhky: +0 (через браузер)
+[atb] ПОМИЛКА: усі запити до АТБ не вдалися
+[atb] беру попередні дані від 2026-12-10T19:42:30.157Z (918 шт)
+[atb] готово: 918 товарів, 917 фото, 141 с (застарілі)
+[varus] промо-товарів: 10000
+[varus] готово: 1986 товарів, 1986 фото, 7 с
+[fora] промо-товарів: 4290 з 4290
+[fora] картинка: https://content.fora.ua/sku/ecommerce/93/480x480wwm/938680_480x480wwm_1f55a690-a131-510b-dc63-87499de61abf.png: HTTP 404
+[fora] готово: 1387 товарів, 1385 фото, 11 с
+[avrora] p59: https://avrora.ua/vsi-tovary/page-59/?features_hash=92-Y&items_per_page=96: HTTP 404
+[avrora] зі знижкою: 5431
+[avrora] готово: 1101 товарів, 1037 фото, 281 с
+[novus-kyiv] магазин 482010105: 3000 промо
+[novus-kyiv] готово: 1100 товарів, 1100 фото, 37 с
+[ekomarket-kyiv] магазин 482800030: 1075 промо
+[ekomarket-kyiv] готово: 806 товарів, 806 фото, 13 с
+[metro-kyiv] магазин 48215610: 2062 промо
+[metro-kyiv] готово: 970 товарів, 970 фото, 17 с
+[metro-kharkiv] магазин 48215613: 1886 промо
+[metro-kharkiv] готово: 948 товарів, 948 фото, 18 с
+[metro-odesa] магазин 48215612: 2044 промо
+[metro-odesa] готово: 965 товарів, 965 фото, 19 с
+[metro-dnipro] магазин 48215614: 2051 промо
+[metro-dnipro] готово: 965 товарів, 965 фото, 33 с
+[novus-lviv] магазин 482010201: 3000 промо
+[novus-lviv] готово: 1136 товарів, 1136 фото, 37 с
+[metro-lviv] магазин 48215637: 1980 промо
+[metro-lviv] готово: 959 товарів, 959 фото, 27 с
+[metro-kryvyirih] магазин 48215620: 1908 промо
+[metro-kryvyirih] готово: 954 товарів, 954 фото, 17 с
+[metro-vinnytsia] магазин 48215621: 2019 промо
+[metro-vinnytsia] готово: 966 товарів, 966 фото, 14 с
+[metro-poltava] магазин 48215625: 1934 промо
+[metro-poltava] готово: 935 товарів, 935 фото, 19 с
+[metro-zhytomyr] магазин 48215639: 1931 промо
+[metro-zhytomyr] готово: 955 товарів, 955 фото, 19 с
+[metro-chernivtsi] магазин 48215628: 2023 промо
+[metro-chernivtsi] готово: 965 товарів, 965 фото, 19 с
+[novus-rivne] магазин 48201022: 3000 промо
+[novus-rivne] готово: 1078 товарів, 1078 фото, 28 с
+[metro-rivne] магазин 48215634: 1419 промо
+[metro-rivne] готово: 825 товарів, 825 фото, 13 с
+[metro-ifrank] магазин 48215627: 2014 промо
+[metro-ifrank] готово: 956 товарів, 956 фото, 18 с
+[газетки] Форта: https://www.forta.store/akczijna-gazeta: fetch failed
+[газетки] GoToShop: HTTP 403 — перемикаюсь на браузер
+порівняння: 1004 з 23083 товарів мають відповідники в інших мережах
